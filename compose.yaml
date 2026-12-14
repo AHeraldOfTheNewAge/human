@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Containerfile
+      target: dev
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./app:/app/app
+      - ./public:/app/public
+    environment:
+      - WATCHPACK_POLLING=true

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules
+
+# Next.js build output
+.next
+out
+build
+coverage
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env*.local
+
+# Container & VCS files
+Containerfile
+Dockerfile
+compose.yaml
+compose.yml
+docker-compose.yml
+docker-compose.yaml
+.containerignore
+.dockerignore
+.git
+.gitignore
+README.md
+LICENSE
+
+# Logs & OS junk
+npm-debug.log*
+.DS_Store
